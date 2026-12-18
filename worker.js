@@ -1,3 +1,4 @@
+// zai-proxy
 export default {
   async fetch(request, env) {
     const cors = {
